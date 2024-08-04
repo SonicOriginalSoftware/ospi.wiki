@@ -23,11 +23,10 @@ These are operations the operating system can perform
 - Update
 - Delete
 - Execute
-  - Applies only to
-    - File
-    - Directory
-    - Link
-    - Socket
+  - File
+  - Directory
+  - Link
+  - Socket
 
 Conventional `write` permissions imply permission to perform `Create`,
 `Update`, and `Delete` Operations.
