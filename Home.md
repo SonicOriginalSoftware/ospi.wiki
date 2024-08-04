@@ -22,12 +22,6 @@ We should not be hampering our progress towards efficiency and efficacy by attem
 
 We have constructs for pinning compatibility already and it should not be the job of an operating system specification to assure compliance and compatibility between updates to its specification. Though this may sound harsh, it is something we need to accept in order to take larger new ground in how we are able to build and use software to improve our lives.
 
-There are already effective instances of versioning without implying some sort of compatibility between versions: Google Play Apps, Apple App Store Apps, Windows OS Builds, etc. Each of these, in effect, leverage a "version" as simply a monotonically increasing integer.
+See [On Versioning](../On-Versioning)
 
-This integer defines the compatibility API. Since compatibility is a concern of the users of your programming interface, whether that be other software, or users, while it is important to express compatibility to those consumers, ultimately, the producer is not the entity that can determine if every part of a change of its specification will break the expected behavior of every consumer.
-
-As such, the responsibility of determining compatible versions rests on the consumer. And if that consumer is a middle-entity between the producer and the end-user (i.e. a human), and that end-user relies on that specification to operate on the middle-entity consumer, it is the responsibility of the middle-entity to report that compatible version range to the user.
-
-Fortunately, if versions are simple integers, that means reporting compatible versions is as simple as expressing integers in a list, a range, or some variation thereof. No more "semantic" constructs that need to adhere to some arbitrary definition of what "breaking" is.
-
-# [Specification](./Specification)
+# [Specification](../Specification)
