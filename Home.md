@@ -16,7 +16,7 @@ If you are well-versed enough in the technological world, you are already aware 
 
 # Backward Compatibility
 
-**OsPI** isn't concerned in *maintaining backwards compatibility*. **It will be an initiative to drive forward operability.**
+**OsPI** isn't concerned in *maintaining backwards compatibility*. **It is an initiative to drive forward operability.**
 
 We should not be hampering our progress towards efficiency and efficacy by attempting to maintain backwards compatibility. Defining a public programming interface means needing to update that interface at times to make it "better". We need to accept that updating necessarily *always* means breaking compatibility, intentional or not.
 
