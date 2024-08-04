@@ -1,6 +1,4 @@
-# Specification
-
-## Entities
+# Entities
 
 These are objects which can be operated on
 
@@ -13,7 +11,7 @@ These are objects which can be operated on
 - Socket
 - Variable
 
-## Operators
+# Operators
 
 These are operations the operating system can perform
 
