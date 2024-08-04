@@ -22,6 +22,6 @@ We should not be hampering our progress towards efficiency and efficacy by attem
 
 We have constructs for pinning compatibility already and it should not be the job of an operating system specification to assure compliance and compatibility between updates to its specification. Though this may sound harsh, it is something we need to accept in order to take larger new ground in how we are able to build and use software to improve our lives.
 
-See [On Versioning](../On-Versioning)
+See [On Versioning](On-Versioning)
 
-# [Specification](../Specification)
+# [Specification](Specification)
