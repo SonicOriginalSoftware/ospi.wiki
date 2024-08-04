@@ -1,26 +1,53 @@
 **Operating System Programming Interface**, Or **OsPI**
 
-Just as how many Application Programming Interfaces (APIs) are described by having entities and operators for those entities (commonly "`CRUD`"), so does an abstract operating system and the tooling contained within it.
+Just as how many Application Programming Interfaces (APIs) are described by
+having entities and operators for those entities (commonly "`CRUD`"), so
+does an abstract operating system and the tooling contained within it.
 
 # Why
 
-**The operating system is an implementation detail to the human race's desire to utilize technology to better their lives.**
+**The operating system is an implementation detail to the human race's
+desire to utilize technology to better their lives.**
 
-POSIX suffers from lacking a framework by which it can frame its inclusion of defining some behavior and excluding others. This has historically made for a difficult update pathway and has splintered its ability to apply across operating systems, despite that being its whole raison d'être. Just see [POSIX Oriented Operating Systems](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems).
+POSIX suffers from lacking a framework by which it can frame its inclusion
+of defining some behavior and excluding others. This has historically made
+for a difficult update pathway and has splintered its ability to apply
+across operating systems, despite that being its whole raison d'être. Just
+see [POSIX Oriented Operating Systems](https://en.wikipedia.org/wiki/
+POSIX#POSIX-oriented_operating_systems).
 
-The familiarity and behavior of various operating systems from various vendors should be converging. There has been some progress on this front in the way of Microsoft's Windows Subsystem for Linux, Apple adopting ARM for its entire hardware line, and more. But that there remains a core difference in the specification between the behavior of all of these platforms, and a commitment to adhere to legacy performance and behavior, means that there will be no way to achieve an operational singularity.
+The familiarity and behavior of various operating systems from various
+vendors should be converging. There has been some progress on this front in
+the way of Microsoft's Windows Subsystem for Linux, Apple adopting ARM for
+its entire hardware line, and more. But that there remains a core
+difference in the specification between the behavior of all of these
+platforms, and a commitment to adhere to legacy performance and behavior,
+means that there will be no way to achieve an operational singularity.
 
 ## Why Should *You* Care
 
-If you are well-versed enough in the technological world, you are already aware of how that lack of true behavioral singularity across platforms affects your ability to do your job efficiently and effectively, and overall, how it prevents us as humans from being able to properly leverage technology to better our lives to the fullest extent.
+If you are well-versed enough in the technological world, you are already
+aware of how that lack of true behavioral singularity across platforms
+affects your ability to do your job efficiently and effectively, and
+overall, how it prevents us as humans from being able to properly leverage
+technology to better our lives to the fullest extent.
 
 # Backward Compatibility
 
-**OsPI** isn't concerned in *maintaining backwards compatibility*. **It is an initiative to drive forward operability.**
+**OsPI** isn't concerned in *maintaining backwards compatibility*. **It is
+an initiative to drive forward operability.**
 
-We should not be hampering our progress towards efficiency and efficacy by attempting to maintain backwards compatibility. Defining a public programming interface means needing to update that interface at times to make it "better". We need to accept that updating necessarily *always* means breaking compatibility, intentional or not.
+We should not be hampering our progress towards efficiency and efficacy by
+attempting to maintain backwards compatibility. Defining a public
+programming interface means needing to update that interface at times to
+make it "better". We need to accept that updating necessarily *always*
+means breaking compatibility, intentional or not.
 
-We have constructs for pinning compatibility already and it should not be the job of an operating system specification to assure compliance and compatibility between updates to its specification. Though this may sound harsh, it is something we need to accept in order to take larger new ground in how we are able to build and use software to improve our lives.
+We have constructs for pinning compatibility already and it should not be
+the job of an operating system specification to assure compliance and
+compatibility between updates to its specification. Though this may sound
+harsh, it is something we need to accept in order to take larger new ground
+in how we are able to build and use software to improve our lives.
 
 See [On Versioning](On-Versioning)
 

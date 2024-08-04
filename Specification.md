@@ -1,3 +1,6 @@
+Tools and operations outside of those enumerated here are beyond the scope
+and core responsibility of an operating system platform.
+
 # Entities
 
 These are objects which can be operated on
@@ -26,9 +29,13 @@ These are operations the operating system can perform
     - Link
     - Socket
 
-Each operator in turn has owners (user, group, and other) and respective permissions for each owner. e.g.:
+Conventional `write` permissions imply permission to perform `Create`,
+`Update`, and `Delete` Operations.
 
-`/home/user/file`
+Each operator in turn has permission categories (user, group, and other)
+and respective permissions for each owner. e.g.:
+
+> `/home/user/file`
 
 |  User   |  Group  | Other  |
 | ------  | ------- | ------ |
@@ -36,36 +43,56 @@ Each operator in turn has owners (user, group, and other) and respective permiss
 
 |  User   |  Group  | Other  |
 | ------  | ------- | ------ |
-| Read    | Read    | Read   |
-| Create  | Create  |        |
-| Update  | Update  |        |
+|  Read   |  Read   |  Read  |
+| Create  |         |        |
+| Update  |         |        |
 | Delete  | Delete  |        |
 | Execute |         |        |
 
-`/opt/directory`
+> `/etc/app-directory/`
 
 |  User   |  Group  | Other  |
 | ------  | ------- | ------ |
-| `root`  | `admin` |        |
+|  `app`  | `admin` |        |
 
 |  User   |  Group  | Other  |
 | ------  | ------- | ------ |
-| Read    | Read    | Read   |
+|  Read   |  Read   |        |
 | Create  |         |        |
 | Update  |         |        |
 | Delete  |         |        |
 | Execute |         |        |
 
-Effectively, `Create`, `Update`, `Delete` combine into the conventional `write` file system permission.
-
 # Examples
 
 ## Create File
 
+- Requires `write` permissions
+
 ## Update Ownership
+
+- Requires `write` permissions
 
 ## Update Mode
 
+- Requires `write` permissions
+
 ## Delete Directory
 
+- Requires `write` permissions
 
+## Execute File
+
+- Requires `write` permissions
+
+## Read Directory
+
+- Requires `read` permissions
+
+## Read File
+
+- Requires `read` permissions
+
+## Read File Contents
+
+- Requires `read` permissions
