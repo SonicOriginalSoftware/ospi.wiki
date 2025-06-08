@@ -66,23 +66,23 @@ and respective permissions for each owner. e.g.:
 
 ## Create File
 
-- Requires `write` permissions
+- Requires `create` permissions
 
 ## Update Ownership
 
-- Requires `write` permissions
+- Requires `update` permissions
 
 ## Update Mode
 
-- Requires `write` permissions
+- Requires `update` permissions
 
 ## Delete Directory
 
-- Requires `write` permissions
+- Requires `delete` permissions
 
 ## Execute File
 
-- Requires `write` permissions
+- Requires `execute` permissions
 
 ## Read Directory
 
